@@ -1,0 +1,9 @@
+Corrected GFED4.1s monthly NetCDF files generated from the original HDF5 files using the processing script.
+
+Contents:
+- GFED4_gen.025x025.YYYYMM.nc
+- GFED4_dailyfrac_gen.025x025.YYYYMM.nc
+- GFED4_3hrfrac_gen.025x025.YYYYMM.nc
+
+Coverage:
+- 2010-2025
